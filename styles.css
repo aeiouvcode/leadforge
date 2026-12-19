@@ -7,3 +7,6 @@ small{font-size:13px} /* UA default small is 0.8333em, under the floor at a 13px
 #dataButton{position:relative}
 #dataButton::after{content:"";position:absolute;inset:-5px 0}
 .rail :focus-visible{outline:2px solid var(--blue2);outline-offset:2px}
+
+/* keyboard focus outside the rail: the UA ring is a hairline on white and invisible on the blue buttons */
+button:focus-visible,a:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
